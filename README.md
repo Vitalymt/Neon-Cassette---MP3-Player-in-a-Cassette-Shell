@@ -3,7 +3,7 @@
 > A portable MP3 player hidden inside a real 1980s audio cassette.
 > Retro on the outside, digital on the inside.
 
-![Cassette Player](5271624631729199381.jpg)
+![Neon Cassette](assets/hero-cassette.png)
 
 ---
 
@@ -76,9 +76,8 @@ Pre-loaded on the MicroSD card: curated 80s tracks. The label design matches the
 
 | Photo | Description |
 |-------|-------------|
+| ![Hero](assets/hero-cassette.png) | AI-generated hero image — neon retro aesthetic |
 | ![Build](5271624631729199381.jpg) | Build process — original cassette vs modified internals |
-
-*AI-generated hero images coming soon.*
 
 ## Tools & Skills
 
