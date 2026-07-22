@@ -25,9 +25,6 @@ No microcontroller. No code. Pure analog meets digital.
 | **3.5mm audio jack** | Panel-mounted headphone output |
 | **Tumbler switch** | Power on/off |
 | **2× tactile buttons** | Volume up / volume down |
-| **Blue LED stick** | Glows with the music volume |
-| **BC547 transistor** | Drives the LED from audio signal |
-| **1N4148 diode + 10μF cap** | Rectifies and smooths the audio signal |
 | **Cassette shell** | Authentic BKB Normal E0-120US housing |
 
 **Total cost: ~820₽ (~$9 USD)**
@@ -36,15 +33,7 @@ No microcontroller. No code. Pure analog meets digital.
 
 The DFPlayer Mini does all the heavy lifting — it reads MP3 files from the MicroSD card and outputs audio through the 3.5mm jack. No programming, no microcontroller, no firmware flashing.
 
-The LED circuit is a simple transistor amplifier driven by the audio signal:
-
-```
-Audio Signal → 1N4148 → 10μF cap → 10kΩ resistor → BC547 base
-BC547 collector → Blue LED → 100Ω resistor → +3.7V
-BC547 emitter → GND
-```
-
-Flip the switch, plug in headphones, press play. The LED pulses with the music.
+Flip the switch, plug in headphones, press play.
 
 ## Pin Wiring (DFPlayer Mini)
 
@@ -64,9 +53,8 @@ IO_2     → "Next track" button → GND
 3. **Mount** DFPlayer and TP4056 on opposite sides of the shell
 4. **Route** audio jack and tumbler to the cassette's original holes (top edge)
 5. **Tuck** the flat Li-Po cell under the DFPlayer
-6. **Solder** the LED circuit on a tiny piece of perfboard
-7. **Test** everything before closing the shell
-8. **Close** with original screws or small drops of superglue
+6. **Test** everything before closing the shell
+7. **Close** with original screws or small drops of superglue
 
 ## Music
 
@@ -82,7 +70,6 @@ Pre-loaded on the MicroSD card: curated 80s tracks. The label design matches the
 ## Tools & Skills
 
 - Hand soldering (through-hole)
-- Basic circuit design (transistor amplifiers, power management)
 - Component sourcing (AliExpress, local electronics shops)
 - Dremel work for shell modification
 
