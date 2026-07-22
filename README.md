@@ -62,10 +62,9 @@ Pre-loaded on the MicroSD card: curated 80s tracks. The label design matches the
 
 ## Gallery
 
-| Photo | Description |
-|-------|-------------|
-| ![Hero](assets/hero-cassette.png) | AI-generated hero image — neon retro aesthetic |
-| ![Build](5271624631729199381.jpg) | Build process — original cassette vs modified internals |
+![Build](5271624631729199381.jpg)
+
+*Build process — original cassette vs modified internals*
 
 ## Tools & Skills
 
