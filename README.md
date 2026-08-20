@@ -6,6 +6,8 @@ Take a dead cassette from the 80s. Gut it. Fill it with modern electronics. Make
 
 No microcontroller. No code. Pure analog meets digital.
 
+![Neon Cassette](assets/hero-cassette.png)
+
 ---
 
 ## What's Inside
